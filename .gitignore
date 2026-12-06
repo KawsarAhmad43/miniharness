@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# MiniHarness local state & user workspace
+.miniharness_setup.json
+miniharness_settings.json
+sandbox_workspace/
+
+# Personal learning notes (do not commit)
+PLAN.md
+LEARNING_GUIDE.md
