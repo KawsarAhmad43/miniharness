@@ -54,7 +54,7 @@ python main.py
 
 ---
 
-## 🎮 Interactive Commands
+##  Interactive Commands
 
 Inside MiniHarness, you can type:
 - `settings` — Change model, switch `auto`/`gpu`/`cpu`, adjust `max_steps`, or toggle HITL approval.
